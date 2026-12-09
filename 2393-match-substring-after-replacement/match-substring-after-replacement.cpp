@@ -16,16 +16,11 @@ public:
                 if(s[i+j] == sub[j]){
                     continue;
                 }
-                if(s[i+j] != sub[j]){
-                    if(mp[sub[j]].find(s[i+j]) != mp[sub[j]].end()){
-                        continue;
-                    }
-                    else{
+                if(s[i+j] != sub[j] && mp[sub[j]].find(s[i+j]) == mp[sub[j]].end()){
                         break;
                     }
                 }
             }
-        }
         return false;
     }
 };
